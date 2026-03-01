@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>daily one goal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="project-footer">
+    <span class="project-name">daily one goal</span>
+    <span class="project-author">by @abftdev</span>
+</div>
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="header">
+            <div class="coin-display">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/066/876/704/small/pixel-art-coin-with-dollar-symbol-8-bit-gold-coin-for-retro-games-and-economic-design-png.png" alt="coin" class="coin-img">
+                <span id="coinCount">000</span>
+            </div>
+            <h1>  what is your goal today?  </h1>
+        </div>
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="type your goal...">
+            <button onclick="addTask()">ADD</button>
+        </div>
+        <div id="taskList"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

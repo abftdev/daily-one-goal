@@ -1,0 +1,147 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('https://64.media.tumblr.com/a30241de82d4801b10194674ccf46349/4dcdba1494f76bfa-02/s540x810/67dc7e8df94c9b0b50b46b79d3cfdb3494ffce05.gifv') fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover; 
+    background-attachment: fixed;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+/* main container */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+/* title and coins */
+.coin-display {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Alinha no canto esquerdo */
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+.coin-img {
+    width: 30px;
+}
+
+#coinCount {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 20px;
+    margin: 0;
+    font-size: 38px;
+    margin-top: 20px;
+    margin-bottom: 50px; 
+    text-transform: lowercase;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+/* (input and add button) */
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.input-group button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/*(task-card)*/
+.task-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.task-card span {
+    font-size: 16px;
+    color: #fff;
+}
+
+/*done button*/
+.complete-btn {
+    background: #4caf50;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.complete-btn:hover {
+    background: #43a047;
+}
+
+.project-footer {
+    position: fixed; 
+    top: 20px;      
+    left: 20px;     
+    z-index: 10;     
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.2;
+}
+
+.project-name {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: #fff;
+}
+
+.project-author {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.7); 
+    margin-top: -5px;
+}
